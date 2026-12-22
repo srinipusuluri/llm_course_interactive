@@ -1,0 +1,70 @@
+"""
+ML, Deep Learning & LLMs: Zero to Practice
+Lecture 25: Regularization: L2 & dropout | Lab SOLUTION
+
+Reference solutions. Try the starter file first!
+Run:  python S02_L25_regularization-l2-and-dropout_lab_solution.py
+Needs: Python 3.10+ and numpy
+"""
+import numpy as np
+
+
+# ======================================================================
+# Exercise 1: Penalty and total loss
+# The weights are 1.5, -0.5 and 2.0, and lambda is 0.1. Compute the L2
+# penalty and add it to a data loss of 0.4. Print the penalty and the
+# total loss, each rounded to 4 places.
+# Expected output:
+#   L2 penalty: 0.65
+#   total loss: 1.05
+# ======================================================================
+print("--- Exercise 1 ---")
+ex1_w = np.array([1.5, -0.5, 2.0])
+ex1_lam = 0.1
+ex1_data_loss = 0.4
+ex1_penalty = ex1_lam * np.sum(ex1_w ** 2)
+print("L2 penalty:", round(float(ex1_penalty), 4))
+print("total loss:", round(float(ex1_data_loss + ex1_penalty), 4))
+
+
+# ======================================================================
+# Exercise 2: Weight decay shrinks w
+# The gradient of the L2 penalty is 2 times lambda times w. With weights
+# 3, -2 and 0.5, lambda 0.5 and learning rate 0.1, take 3 gradient steps
+# on the penalty alone and print the weights after each step.
+# Expected output:
+#   step 1: [ 2.7  -1.8   0.45]
+#   step 2: [ 2.43  -1.62   0.405]
+#   step 3: [ 2.187 -1.458  0.365]
+# ======================================================================
+print("--- Exercise 2 ---")
+ex2_w = np.array([3.0, -2.0, 0.5])
+ex2_lr, ex2_lam = 0.1, 0.5
+for ex2_step in range(1, 4):
+    ex2_w = ex2_w - ex2_lr * (2 * ex2_lam * ex2_w)
+    print(f"step {ex2_step}:", ex2_w.round(3))
+
+
+# ======================================================================
+# Exercise 3: Your own dropout
+# Write dropout, taking activations h, a drop rate and a random
+# generator. Keep each value with chance 1 minus the drop rate and
+# divide the survivors by that keep chance. Use 10000 ones and a drop
+# rate of 0.2.
+# Expected output:
+#   fraction zeroed: 0.202
+#   survivor value : 1.25
+#   mean activation: 0.997
+# ======================================================================
+print("--- Exercise 3 ---")
+def dropout(h, drop, rng):
+    keep = 1 - drop
+    mask = (rng.random(h.shape) < keep) / keep
+    return h * mask
+
+ex3_rng = np.random.default_rng(1)
+ex3_h = np.ones(10000)
+ex3_out = dropout(ex3_h, 0.2, ex3_rng)
+print("fraction zeroed:", round(float(np.mean(ex3_out == 0)), 3))
+print("survivor value :", float(ex3_out.max()))
+print("mean activation:", round(float(ex3_out.mean()), 3))

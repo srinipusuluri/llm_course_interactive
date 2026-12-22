@@ -1,0 +1,976 @@
+[
+ {
+  "lec": 1,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Welcome and How to Run the Code",
+  "key": "S01_L01_welcome-and-how-to-run-the-code",
+  "duration": "2:37",
+  "description": "Meet the course, see how each lecture and lab works, and set up four ways to run the code: in the browser, in Google Colab, on your computer and in VS Code for the web.",
+  "drive": {
+   "video": "1LRTiDAP2vUzf8aZVAcJyD7fNpMI5E5YU",
+   "pptx": "1zScZpZ8zafAMrt_pGex8Imznij4xi71C",
+   "script": "1eu7tetHkSHDAXLMfA5EcpBZaMCKfkiQw"
+  }
+ },
+ {
+  "lec": 2,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "What Is Machine Learning?",
+  "key": "S01_L02_what-is-machine-learning",
+  "duration": "5:07",
+  "description": "Learn how machine learning differs from normal programming, the five parts of every ML project, and train your first model, a straight line, with NumPy.",
+  "drive": {
+   "video": "1PHwFJ7OT4gaohMTOBIEtAgx0oSVGCyBX",
+   "pptx": "1JBpfQuuxkm3ICbR2WsINLiH9zay1xC5E",
+   "script": "1iyrNaRCHXq6BZ3_XEwyV2cuhRMlQBJL7",
+   "labZip": "1u8I5LPIhm8w0DuAICWvvNtUiDap5aGwS"
+  },
+  "code": true
+ },
+ {
+  "lec": 3,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Train / test split",
+  "key": "S01_L03_train-test-split",
+  "duration": "4:25",
+  "description": "Split data into training and test sets with scikit-learn's train_test_split, and use test_size, random_state and stratify correctly.",
+  "drive": {
+   "video": "1_X4yQ7_vmUSAKGhoUsabBzktPWWHnmd5",
+   "pptx": "1wIWbUy0Fidys8nMtFAEwd8SeCq6Ux2bR",
+   "script": "1UYhpMbfrb3GZNOeab5J9Y5VcB7Ur2iJs",
+   "labZip": "19prWji4TSUjqlWv1s6FV2HbUmWjd9fU6"
+  },
+  "code": true
+ },
+ {
+  "lec": 4,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Features & labels with pandas",
+  "key": "S01_L04_features-and-labels-with-pandas",
+  "duration": "4:28",
+  "description": "Hold tabular data in a pandas DataFrame, split it into features X and label y, and inspect it with describe and value_counts.",
+  "drive": {
+   "video": "1xviKN6sQFNi3IKCjbDfmLHZeezlxwGg3",
+   "pptx": "1Fol6dCdiDimCK7I9eWFIvdL7F3INnkaS",
+   "script": "1I9mvqx_PH8EbUW_rZJmccZ222TR3tbuF",
+   "labZip": "1DCA4J7sJNlrw-L8dXD-fhTDkzGSMXTij"
+  },
+  "code": true
+ },
+ {
+  "lec": 5,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Linear regression",
+  "key": "S01_L05_linear-regression",
+  "duration": "4:28",
+  "description": "Fit a linear regression with scikit-learn to predict house prices from area, read the slope and intercept, and make predictions.",
+  "drive": {
+   "video": "1HADuxoopgmIv_MoCHw4EvRCoycP7mQeq",
+   "pptx": "1gouDsya3AbB1eOkd6hqxCgYmt2oXGvQi",
+   "script": "1w69bv-9sIl8Iuaz_7rmLzzifD0_UlxL5",
+   "labZip": "1RBGmVpEWg3x_7-vS4PICVnhHY3-w1okK"
+  },
+  "code": true
+ },
+ {
+  "lec": 6,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Regression metrics",
+  "key": "S01_L06_regression-metrics",
+  "duration": "4:39",
+  "description": "Measure regression models with MAE, RMSE and R squared in scikit-learn, check them by hand, and learn which metric fits which job.",
+  "drive": {
+   "video": "1IozucZ5mgXYGEJBjMOOL3vomhR5ai_3q",
+   "pptx": "1lwnOvA0VaMBu_y9AJL_CmBG8LRRKaHja",
+   "script": "1xqfbrB1teEakNqA0tEIYKKTSfDzLSctO",
+   "labZip": "189mIrdHXdcKq9P2Q_xoA-nxCZVnwPf21"
+  },
+  "code": true
+ },
+ {
+  "lec": 7,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Logistic regression (classification)",
+  "key": "S01_L07_logistic-regression-classification",
+  "duration": "4:45",
+  "description": "Train a logistic regression classifier in a scikit-learn pipeline with scaling, measure test accuracy and read class probabilities.",
+  "drive": {
+   "video": "1kiCKPjM4C3jiSkqcsvOBQTGX3PBJJ_h8",
+   "pptx": "11KP8Wkc95JKSIv8FjWm6Y4QNix_1cN2s",
+   "script": "1BebGLFDeIgTLEQdt5_zAOyO5LoarUpBm",
+   "labZip": "13RP1RXpe9fA5_YSEvyxAjPy2Txb0J3V2"
+  },
+  "code": true
+ },
+ {
+  "lec": 8,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Confusion matrix, precision & recall",
+  "key": "S01_L08_confusion-matrix-precision-and-recall",
+  "duration": "4:34",
+  "description": "Go beyond accuracy: read a confusion matrix and compute precision, recall and F1 with scikit-learn, by hand and in code.",
+  "drive": {
+   "video": "1UEOusPff3PTWBPnbH1cnXq8pIDwQhxG6",
+   "pptx": "1Wk9B9570tidfgk3OZZ7z5sQ9xXoBiPiQ",
+   "script": "1DUrKGFiIDrbNlUSt6Qr5jYj8p-Eq3DG-",
+   "labZip": "1qwMp4tBfaWG8lq6YcJGCm5sGGmUNokp9"
+  },
+  "code": true
+ },
+ {
+  "lec": 9,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Overfitting vs underfitting",
+  "key": "S01_L09_overfitting-vs-underfitting",
+  "duration": "4:27",
+  "description": "See underfitting and overfitting happen as a decision tree grows deeper, spot them from train and test accuracy, and learn the fixes.",
+  "drive": {
+   "video": "1OSZ4_Uc2FDnr0sU8BcQ0SqS8ZiEMhVcV",
+   "pptx": "1U_VMaC1U_XYH-zIEQr5fwkA8cw7hrRUv",
+   "script": "1VigLFwUBv1JllkzxPA_QYl7gVhU7p-xB",
+   "labZip": "1flHDV2kc-B2OfiBkGJpNthEI6lo7q2n6"
+  },
+  "code": true
+ },
+ {
+  "lec": 10,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Cross-validation",
+  "key": "S01_L10_cross-validation",
+  "duration": "4:27",
+  "description": "Use 5-fold cross-validation with cross_val_score to get a reliable score from the mean and spread of five train/test splits.",
+  "drive": {
+   "video": "1VTVzFzjGyIPDxx9V3oapReaG7gQiPLuL",
+   "pptx": "1Usy-gRDSaeATKTBhPGwwazEVzBJHyKAA",
+   "script": "1_V_KIRU4NG1QYEwEMwyIawRBercVKMml",
+   "labZip": "1iwCXLNvT_PytPHTnUF9F7S1POanmdvr1"
+  },
+  "code": true
+ },
+ {
+  "lec": 11,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Decision tree",
+  "key": "S01_L11_decision-tree",
+  "duration": "4:36",
+  "description": "Train a shallow decision tree on the iris flowers, print its learned if/else rules with export_text, and see how Gini impurity picks each split.",
+  "drive": {
+   "video": "1jVAbEPmsxzT2KKFRyjdcEnyzqrJ2REPB",
+   "pptx": "1jR01r5-JhtTDS3s-6plVWPA7MOrPG4Po",
+   "script": "14tF1pl8nhXdXdwSgyzbW-eoE_BXu9y1Z",
+   "labZip": "1_YASWqvEJ-Xd18eF5mnsqk9ee4GlM_JE"
+  },
+  "code": true
+ },
+ {
+  "lec": 12,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Random forest (ensembles)",
+  "key": "S01_L12_random-forest-ensembles",
+  "duration": "4:28",
+  "description": "Train a random forest of 100 decision trees on the wine data, see why an ensemble beats one tree, and rank features with feature_importances_.",
+  "drive": {
+   "video": "1OgbxbxSVpir7dwbqFHHTI2I5UcXSK7nU",
+   "pptx": "17XjR_a4jlS2_YxBhDkqT_XhOn8Np_-J4",
+   "script": "1YakH00Ub3asEPSoRw6hsIa8PCh7S-l4x",
+   "labZip": "1wZuBtTQOwQ-h7Zb5eTM0k0_nIR3WQNE2"
+  },
+  "code": true
+ },
+ {
+  "lec": 13,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Feature scaling",
+  "key": "S01_L13_feature-scaling",
+  "duration": "4:43",
+  "description": "Rescale features to mean 0 and standard deviation 1 with StandardScaler, check the math by hand, and learn to fit on training data only.",
+  "drive": {
+   "video": "1-2h0BGE7Z-qbPHsnrVpo50uXHhntWAgM",
+   "pptx": "1lICRwHgMVaIHAi4bf-BEqhtLVJOPQ-Vq",
+   "script": "1FEPQmHCcsOFl2KWAh_JYBjf0TJhzt-I0",
+   "labZip": "1dOz04Y3SyxgQM1LPfL3_aYRK7QwbOuTT"
+  },
+  "code": true
+ },
+ {
+  "lec": 14,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "Hyperparameter search",
+  "key": "S01_L14_hyperparameter-search",
+  "duration": "4:26",
+  "description": "Tune a model's hyperparameters with GridSearchCV: try each setting with cross-validation, read the best parameters and score, and keep the test set clean.",
+  "drive": {
+   "video": "1SGLncvcqOku9yZGsaz4hjfes5npLsjgZ",
+   "pptx": "1-3F6oQzSONGcIgdrUN3o2AsehkXlsnjw",
+   "script": "1z5vO4rRyqqkj-BHqtJcad8rRhJ5c2Y8j",
+   "labZip": "1NhKDlaunX882y1cADVZ37al1kwwfZp9W"
+  },
+  "code": true
+ },
+ {
+  "lec": 15,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "K-means clustering",
+  "key": "S01_L15_k-means-clustering",
+  "duration": "4:42",
+  "description": "Group unlabeled points with K-means: assign to the nearest center, move centers to the mean, and choose K with the elbow of the inertia curve.",
+  "drive": {
+   "video": "125l3KNsDCilng6MLEkVFWGir_tzJNZ1m",
+   "pptx": "1w86HcVpTGANtjZXT4L656zkfT8964xZg",
+   "script": "1SspSvPeP61lWwSn_u7mwURoauzZ2DBQb",
+   "labZip": "1UPnSGAuZCKV-ZfxYIThCSdjsIqxnSLDt"
+  },
+  "code": true
+ },
+ {
+  "lec": 16,
+  "section": 1,
+  "sectionTitle": "Machine Learning",
+  "title": "PCA (dimensionality reduction)",
+  "key": "S01_L16_pca-dimensionality-reduction",
+  "duration": "4:45",
+  "description": "Compress 64 pixel features of handwritten digits into 10 principal components with PCA and measure the variance kept with explained_variance_ratio_.",
+  "drive": {
+   "video": "1wUTam05uEQZGWdF5AaFNHL7Cw4jKj0FZ",
+   "pptx": "1f0b-ilHYazM1uZqVKR3Z5N58nSJrWNxV",
+   "script": "1h8rZcW-MleAj3y5nhbYLvqUHffuwdXAt",
+   "labZip": "1gXGSrr6qcajusnO4dzQBfa9LX7Zik4CP"
+  },
+  "code": true
+ },
+ {
+  "lec": 17,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "A single neuron",
+  "key": "S02_L17_a-single-neuron",
+  "duration": "4:22",
+  "description": "Build one artificial neuron with NumPy: weights, a bias, the weighted sum with np.dot and the sigmoid activation.",
+  "drive": {
+   "video": "11ZPw8gNknsmE3AoeHcqH24IJrGmEfmhQ",
+   "pptx": "1uQr27ey8YI5aopfJ7TJwX9_n2uNzABmI",
+   "script": "1GCQSPrX2QvdN2wAvyEJFlAoWT98REVcJ",
+   "labZip": "1rxoTaJOeRJT4VJOXZFu9QaGfyp3M-ZjS"
+  },
+  "code": true
+ },
+ {
+  "lec": 18,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Activation functions",
+  "key": "S02_L18_activation-functions",
+  "duration": "4:40",
+  "description": "Compare ReLU, sigmoid, tanh and GELU side by side in NumPy and see why non-linearity lets stacked layers learn complex patterns.",
+  "drive": {
+   "video": "14rBbpiByWLretDf---EwMgIMYzWjhW9g",
+   "pptx": "1FaQ0MHu8kpwi9Ex7bz3mNwiv48USkJuC",
+   "script": "1_XVzk1ofpaFFdnxSJ9LkaVdvEOreKWjv",
+   "labZip": "1LhluygyzcbUMx9kErfTv1fq_44vmyNx8"
+  },
+  "code": true
+ },
+ {
+  "lec": 19,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Layers & the forward pass",
+  "key": "S02_L19_layers-and-the-forward-pass",
+  "duration": "4:28",
+  "description": "Stack neurons into layers: write a layer as a matrix multiply plus bias, run a two-layer forward pass in NumPy and check the shapes.",
+  "drive": {
+   "video": "1xW5FaW-vjoKVDQjI6SIOl_9eeT0FwcXv",
+   "pptx": "1G0T82xbb5wgQtGYaBbBFVhQrfHLvZCim",
+   "script": "1_qfsg1a5fP3rHjiXmaQxX8XDFl0zvbKx",
+   "labZip": "1J2QP-CQVz01hIEQvkYThbG_AP2CdTHKf"
+  },
+  "code": true
+ },
+ {
+  "lec": 20,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Loss functions",
+  "key": "S02_L20_loss-functions",
+  "duration": "4:34",
+  "description": "Turn model error into one number: compute mean squared error for regression and binary cross-entropy for classification in NumPy.",
+  "drive": {
+   "video": "1eaNwrbQt02xdOG7KPw8uNAf5ea6uM5Ul",
+   "pptx": "1N7w8EFZK3nCE0wgIpqMTxbon2iNyYVfp",
+   "script": "1zZI4i0Y8mfgNd1QDCCzSMvGbdE3TngqO",
+   "labZip": "1zKmBRfWkRVLoHPIHHRQMosYfeCILjn-U"
+  },
+  "code": true
+ },
+ {
+  "lec": 21,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Gradient descent",
+  "key": "S02_L21_gradient-descent",
+  "duration": "4:43",
+  "description": "Minimize a loss with gradient descent in plain Python: compute the gradient, apply the update rule and see how the learning rate changes convergence.",
+  "drive": {
+   "video": "1XZyraynmcH9Loz9UXOtbrtiXO4DPmDXr",
+   "pptx": "1dFdsA3tyZnQFN5oGcDN5gY_wbrP6P29Q",
+   "script": "1cAu--E3z7NQqZdg2EdzLqpO-RQ64TQ2S",
+   "labZip": "1atdqOsE4ml0KkGORTfk1LqSG-oEKBp42"
+  },
+  "code": true
+ },
+ {
+  "lec": 22,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Backpropagation: train a network on XOR",
+  "key": "S02_L22_backpropagation-train-a-network-on-xor",
+  "duration": "4:59",
+  "description": "Write backpropagation by hand in NumPy and train a 2-4-1 neural network on XOR, the classic problem a single neuron cannot solve.",
+  "drive": {
+   "video": "1r5Jb8u0ChDxPw7zFHHoeBCP94la9M0My",
+   "pptx": "1FriI5QvLQJo28efgIwYJ_AdahEz_W4nX",
+   "script": "1--iCg4CeMLUN2jxAcK87HmjbGTTIXFuG",
+   "labZip": "1tTm8DIGR6bRnshEL8O7QQOZ2a-nUCtl2"
+  },
+  "code": true
+ },
+ {
+  "lec": 23,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Softmax & cross-entropy",
+  "key": "S02_L23_softmax-and-cross-entropy",
+  "duration": "4:42",
+  "description": "Turn logits into probabilities with a numerically stable softmax, then score them with cross-entropy, the loss behind classifiers and LLMs.",
+  "drive": {
+   "video": "1lgBUj-bMu_aMOR4p9QoF_brLVdIlXJ6m",
+   "pptx": "1ZZKEd9wZVX0kae6gKjm3OuuGtO4jUUSv",
+   "script": "11T-PhB3qExvc9gSclmotALBWJxGGtNXR",
+   "labZip": "1I98pqnjSvbzd5H91WmRj-aV_wPWLl-bi"
+  },
+  "code": true
+ },
+ {
+  "lec": 24,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Optimizers: SGD, momentum, Adam",
+  "key": "S02_L24_optimizers-sgd-momentum-adam",
+  "duration": "4:58",
+  "description": "Race plain SGD, momentum and Adam down the same narrow valley in NumPy, and see how velocity and per-parameter step sizes speed up training.",
+  "drive": {
+   "video": "1lYplJt9LUn2xg2YOcvaiSPQZokLy5Ar6",
+   "pptx": "1Z9YX6Ik8Q5mdvry9vRGp7tPWX_foDFVI",
+   "script": "1PxFafkZgRGyRbQkbs6n5U_Td-2vTyu9x",
+   "labZip": "1ZUfnaAoqnIanmyUMtgDHy_OeaLR1y46j"
+  },
+  "code": true
+ },
+ {
+  "lec": 25,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Regularization: L2 & dropout",
+  "key": "S02_L25_regularization-l2-and-dropout",
+  "duration": "4:36",
+  "description": "Fight overfitting in NumPy: compute an L2 weight penalty and apply inverted dropout, then see their PyTorch versions, weight decay and nn.Dropout.",
+  "drive": {
+   "video": "14S2-MqTUS2ZEzdapiYnIvoFJSVf8eJbG",
+   "pptx": "15BePNGWEQyX5h9jEph6o-b_oYDBWdkUW",
+   "script": "1J1s_cJmLHizEgByrq40qd78nMTaYA0Rc",
+   "labZip": "1dnsk6JYJsDkpUnnAnw7xJ3KMBmnJCdjA"
+  },
+  "code": true
+ },
+ {
+  "lec": 26,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Mini-batches & epochs",
+  "key": "S02_L26_mini-batches-and-epochs",
+  "duration": "4:25",
+  "description": "Train linear regression with mini-batch SGD in NumPy: shuffle each epoch, slice the data into batches and count steps per epoch.",
+  "drive": {
+   "video": "1bvvkbggQTlGybuwqOCkBPQSFo7EMzn57",
+   "pptx": "1j0p6uhzBE4VSDz8oPBwWu1FyWvX3oQ35",
+   "script": "1n0UB2UKi6-PYk4SrzhXFADD_NIXwru6p",
+   "labZip": "1WJWmnqAYLGFoK7LZ2_SAwAudlX7BABwI"
+  },
+  "code": true
+ },
+ {
+  "lec": 27,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "A neural network with scikit-learn",
+  "key": "S02_L27_a-neural-network-with-scikit-learn",
+  "duration": "4:27",
+  "description": "Train scikit-learn's MLPClassifier on handwritten digits: scale with StandardScaler, fit, and score on held-out test data (97.1% accuracy).",
+  "drive": {
+   "video": "10fiaxsOyFAS155g75KavhV5YGY9-Zyqv",
+   "pptx": "1-0Fm9l3PeB7BDgkcH2JcfvCeYyDE_Z3_",
+   "script": "1ViVlxqz-tpb0Zi6-nCCyoH3Gt3W59rmG",
+   "labZip": "1-vEPPhIZhxEkI7cVh94_NEEBeZId2A4b"
+  },
+  "code": true
+ },
+ {
+  "lec": 28,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Convolution (CNN building block)",
+  "key": "S02_L28_convolution-cnn-building-block",
+  "duration": "4:38",
+  "description": "Slide a 3x3 kernel over a tiny image in NumPy to detect a vertical edge, the operation at the heart of every convolutional neural network.",
+  "drive": {
+   "video": "1YCdBcFbqvD3G--ghftByFHIMOSKmJddF",
+   "pptx": "1QyWoPBxBKTYi-kSuhK-GIlwEmBuEb1dY",
+   "script": "1QHU8CYDx6plXyyS2ou72K_SPe6_-jjyH",
+   "labZip": "1F1oHD1O6jqvxqBUB9v8BY7PsdWk0awr3"
+  },
+  "code": true
+ },
+ {
+  "lec": 29,
+  "section": 2,
+  "sectionTitle": "Deep Learning",
+  "title": "Recurrent step (sequences)",
+  "key": "S02_L29_recurrent-step-sequences",
+  "duration": "4:43",
+  "description": "Build a recurrent neural network step in NumPy: update a hidden state from each input and the previous state, and see why RNNs struggle with long memory.",
+  "drive": {
+   "video": "1T5QweMPL3I4vCuZ_6w2A-y9B8P__YBNI",
+   "pptx": "1I5cUdVYNtKL0pWACDYr_dljKiRrmAz7l",
+   "script": "1QnAXEWW1R3X424NGKGstnDTsLvX6um9u",
+   "labZip": "1x5pKdBgScOafHYW8UYtYVDrluyfaaU8j"
+  },
+  "code": true
+ },
+ {
+  "lec": 30,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Tokenization",
+  "key": "S03_L30_tokenization",
+  "duration": "4:35",
+  "description": "Train a tiny Byte-Pair Encoding tokenizer in pure Python and see how LLMs turn text into subword tokens and IDs.",
+  "drive": {
+   "video": "1Se5phtKhj9ySwOAKgPW4jWykvBszPI4H",
+   "pptx": "1nAseV94ET0GWc56ekUG9UY5ZHiCUnPY6",
+   "script": "1Kf3kfsldWW9C90Ay68YFAUeIvApPP05D",
+   "labZip": "1ncqkvSytFZRHat8XDdyWwMle81sfKsH-"
+  },
+  "code": true
+ },
+ {
+  "lec": 31,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Embeddings & cosine similarity",
+  "key": "S03_L31_embeddings-and-cosine-similarity",
+  "duration": "4:19",
+  "description": "Represent words as embedding vectors and compare their meaning with cosine similarity in NumPy, the idea behind semantic search and RAG.",
+  "drive": {
+   "video": "1wMRBC4xbAtBwJJB0mB3fukZScki6clPJ",
+   "pptx": "1EHY1NO6o2-aMU5TwNHN3tDUH36r-Db9Z",
+   "script": "1pS287d8uCc7OlI_34_E0pPORlZJakFpy",
+   "labZip": "19irCe9iUX8emgBmnCrnFvadz5UTUq5Bc"
+  },
+  "code": true
+ },
+ {
+  "lec": 32,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Positional encoding",
+  "key": "S03_L32_positional-encoding",
+  "duration": "4:39",
+  "description": "Build the sine and cosine positional encodings of the original transformer in NumPy and see why word order needs them.",
+  "drive": {
+   "video": "1D2r18jdoJGO6nYRr_z9v05Dk2oO7Wa5c",
+   "pptx": "1bxB4H_hl_1_-a6Hos6XIOzXWx3RYq-eG",
+   "script": "1U8pvUhWz7ZrZHRgV31nIEa2y0vSUbR-I",
+   "labZip": "1djp8jc0Yd518345Wc8kNbwMOMQpPjlCA"
+  },
+  "code": true
+ },
+ {
+  "lec": 33,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Self-attention",
+  "key": "S03_L33_self-attention",
+  "duration": "4:47",
+  "description": "Build scaled dot-product self-attention in NumPy: queries, keys, values, the softmax weights and the weighted mix of values.",
+  "drive": {
+   "video": "1qoUW2KdGTylEd1DwP6EVcjNfvgVOfOK0",
+   "pptx": "1L_1gCLleG7VBqbd_z01b1TZ_1ecVPEy6",
+   "script": "1fTJx5LarM00FhWPM5FtIYi-di1rRwMeF",
+   "labZip": "1HiB-i_NSaw-rPMXivk3vLkixTJN9Vhtu"
+  },
+  "code": true
+ },
+ {
+  "lec": 34,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Causal mask (decoder / GPT-style)",
+  "key": "S03_L34_causal-mask-decoder-gpt-style",
+  "duration": "4:18",
+  "description": "Add a causal mask to attention in NumPy so each token only sees earlier tokens, the trick behind GPT-style text generation.",
+  "drive": {
+   "video": "1F8xfLfZG28ZB8GhpHEpWWZjG1SjVQfp0",
+   "pptx": "1xmAqCA4mr2oKpGSC8PEoHGysF1ZaXeJO",
+   "script": "1V2wygkcETmERYERjsNm9gB90wNJwVNNb",
+   "labZip": "1_KXG5EKxDD14G2X6qIxtxzWm2tJVTNKA"
+  },
+  "code": true
+ },
+ {
+  "lec": 35,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Multi-head attention",
+  "key": "S03_L35_multi-head-attention",
+  "duration": "4:28",
+  "description": "Split attention into parallel heads in NumPy with reshape and transpose, then concatenate them and mix with an output projection.",
+  "drive": {
+   "video": "1D-7_9oywU_l6p2iK1CyVODTMrsdDd_eu",
+   "pptx": "1n3VTN-wRtRFLd6a0niymgy2b93DrMktG",
+   "script": "1LJcpVLwLqmsAi3r-v794PogDOGlS3mre",
+   "labZip": "1VsieVdEETRbVbsW0E1rvpNBICxEBNG0A"
+  },
+  "code": true
+ },
+ {
+  "lec": 36,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "The transformer block",
+  "key": "S03_L36_the-transformer-block",
+  "duration": "4:51",
+  "description": "Build a full transformer block in NumPy: layer norm, masked attention, a GELU feed-forward network and residual connections, then stack three.",
+  "drive": {
+   "video": "1HWPuR44Jf2tQNhNnepM0c4_ZGwKXFR9j",
+   "pptx": "1OJGU_37fNvEvMIQw4XgVyq-xtfZsDHdE",
+   "script": "187mHqt_IJ6DnJDq4MSFIagR63hzJRcWp",
+   "labZip": "1e5Nc3P-APF5IpNVCtNdkvuiEaJ18U3vN"
+  },
+  "code": true
+ },
+ {
+  "lec": 37,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "A tiny language model (bigram)",
+  "key": "S03_L37_a-tiny-language-model-bigram",
+  "duration": "4:16",
+  "description": "Build a bigram language model in pure Python: count which word follows which, then generate new text by sampling the next word.",
+  "drive": {
+   "video": "1IQqo61QSQT1MmEYtgPwRf790FctYI4Ex",
+   "pptx": "1OYDIgNARCweugKcqQNWMGTNP0g4LPoBU",
+   "script": "1fsgROvwtHt04feodf0yiE4HbU5_iLHSg",
+   "labZip": "1jRqIyQKvNIKGApiP0iQh89iW4DVSx-nr"
+  },
+  "code": true
+ },
+ {
+  "lec": 38,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Sampling: temperature, top-k, top-p",
+  "key": "S03_L38_sampling-temperature-top-k-top-p",
+  "duration": "5:07",
+  "description": "See how an LLM picks its next token: temperature scaling before softmax, then top-k and top-p filtering, coded step by step with NumPy.",
+  "drive": {
+   "video": "1QodnUI3DohLWHNLL2X3CffPxsCs2TSWc",
+   "pptx": "1g-tqBxG4ouEpL2f5JpBWbVJ1bWDm6QtK",
+   "script": "1HyeKfazhLE75eHUp2JWfRtH5b4roI5S7",
+   "labZip": "1Mb5tXaZdKSYo4Ky6GCCKi6sqXE_IEhBm"
+  },
+  "code": true
+ },
+ {
+  "lec": 39,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Perplexity",
+  "key": "S03_L39_perplexity",
+  "duration": "4:45",
+  "description": "Measure how surprised a language model is by real text: compute perplexity from token probabilities with NumPy and read it as a number of choices.",
+  "drive": {
+   "video": "1RjToapW5GZ21TwDdJDdSTlYu_GTdyMmL",
+   "pptx": "1U054IfCC0FROJxHH-Tet4CB7pkHaxO_v",
+   "script": "1oqNRMWLzYUP4vrg6SwcYBixK5jJbjl1B",
+   "labZip": "1BangSUKqxuZPiU1vB9YH46SceR3CKJ_3"
+  },
+  "code": true
+ },
+ {
+  "lec": 40,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Prompts & chat templates",
+  "key": "S03_L40_prompts-and-chat-templates",
+  "duration": "4:47",
+  "description": "Build a chat prompt the way LLM APIs expect it: system, user and assistant messages with few-shot examples, then the same call in the Anthropic SDK.",
+  "drive": {
+   "video": "1PEBVya66DkMvCNtzMfPNP1MmoO_R-pk5",
+   "pptx": "1UR8RACK5G6eZEaIzh7dctlIJLig0MlR2",
+   "script": "1U-19DJNG6PHcxGoD0tGnCTHPyuaI7g6c",
+   "labZip": "1sF90_xc6ocd0ZhUOiz6GHpML64j3U0kJ"
+  },
+  "code": true
+ },
+ {
+  "lec": 41,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "RAG: retrieval-augmented generation",
+  "key": "S03_L41_rag-retrieval-augmented-generation",
+  "duration": "4:58",
+  "description": "Build a tiny RAG pipeline with scikit-learn: TF-IDF vectors, cosine similarity to retrieve a document, and a prompt that answers from that context.",
+  "drive": {
+   "video": "1_FuU6gHpHTH_bX0ajKxcNo3neOxraY9m",
+   "pptx": "14SSh3SKeNYyPuI08thdf8K8IGWgVeJGv",
+   "script": "1b_TXEWoNVQ39FzKgMKQF_s5fiskM9brV",
+   "labZip": "14dJ7vLPgsnZKl-1AQtIssqj1HsQHtBls"
+  },
+  "code": true
+ },
+ {
+  "lec": 42,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Fine-tuning & LoRA",
+  "key": "S03_L42_fine-tuning-and-lora",
+  "duration": "4:52",
+  "description": "Learn how LoRA fine-tunes large models: freeze W, train a low-rank update B times A, and count the parameters saved with NumPy.",
+  "drive": {
+   "video": "1YqAtt9alvYwPpIV8y-MUZJ16-rbuMYVv",
+   "pptx": "19Y6jio3yOVNwf2M-yQcTla9wP36Ak46I",
+   "script": "1LAcYA6zMHW1CZdCUDFO60Lcdbh7XQh2f",
+   "labZip": "1PtMZzrG436ji6YK6ScAZxh27cMa8HfXO"
+  },
+  "code": true
+ },
+ {
+  "lec": 43,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Quantization",
+  "key": "S03_L43_quantization",
+  "duration": "5:01",
+  "description": "Quantize 32-bit weights to 8-bit integers with NumPy, measure the rounding error, and estimate how much memory a 7B model needs in fp16 and int4.",
+  "drive": {
+   "video": "1RVZDFi5fr6TRZqfO_0Qsd9f7sAcVnGgk",
+   "pptx": "1JurLPI9_k2x3lSAmM9DrIOXufF-jOKnv",
+   "script": "11KL9oUnDttZte9e_HmndqlEI_msr24Bf",
+   "labZip": "1D5-Y1jzE2E_Qk1dYEATTrbIufOJWfLQr"
+  },
+  "code": true
+ },
+ {
+  "lec": 44,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "KV cache & context window",
+  "key": "S03_L44_kv-cache-and-context-window",
+  "duration": "4:44",
+  "description": "Count the work an LLM saves by caching keys and values while generating, and estimate how much memory the KV cache needs as the context window grows.",
+  "drive": {
+   "video": "1GttEUpNO4UMpro93uNpKRtsQCCPv5ZQX",
+   "pptx": "1xLgQK3v3EVfB8JGrdylXl8ipLMH1Ehpc",
+   "script": "197snEXpl-iuucwSKOsu8rv9oRq6hTyOJ",
+   "labZip": "12Yr1Im6efGiXnx4l9qbJqb3xhGdEJ-H3"
+  },
+  "code": true
+ },
+ {
+  "lec": 45,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Calling an LLM API",
+  "key": "S03_L45_calling-an-llm-api",
+  "duration": "4:34",
+  "description": "Build an LLM API request (model, max_tokens, temperature, system, messages), view it as JSON, and send it with the Anthropic Python SDK.",
+  "drive": {
+   "video": "17C9fOjL_u78131ZUcD_7M-ZO-7s1RQ63",
+   "pptx": "1oLNTayknioUC6L9ZA1rKxYQLgk8gReqp",
+   "script": "1pd5Lx5HqTv_pqlOyxmWWw-U4ds21gUj2",
+   "labZip": "1k2hHxIfAcWv5Seth_02rHe4WxUpErkL0"
+  },
+  "code": true
+ },
+ {
+  "lec": 46,
+  "section": 3,
+  "sectionTitle": "Large Language Models",
+  "title": "Evaluating LLM outputs",
+  "key": "S03_L46_evaluating-llm-outputs",
+  "duration": "4:21",
+  "description": "Test LLM answers like code: build a small question set, score answers with exact-match and keyword rules, and see where simple rules go wrong.",
+  "drive": {
+   "video": "1_VT3RksR5VsBPBQClNVOIYAVlLFXz0LS",
+   "pptx": "1DG4-tcuicw0Sw2nEfqIit1U2FfIAp_b0",
+   "script": "1AhAUMx-c-eKdgHajcYOJ3PiHZ4knUJpX",
+   "labZip": "1nd0yEkHvawQaq_eV3ffwMV9Fb8JlnQ78"
+  },
+  "code": true
+ },
+ {
+  "lec": 47,
+  "section": 4,
+  "sectionTitle": "LangChain, LangGraph & LangSmith",
+  "title": "LangChain: prompts, models & chains (LCEL)",
+  "key": "S04_L47_langchain-prompts-models-and-chains-lcel",
+  "duration": "4:38",
+  "description": "Rebuild LangChain's pipe operator (LCEL) in plain Python: Runnables with invoke and batch, chaining a prompt, a model and a parser, and the real LangChain version.",
+  "drive": {
+   "video": "1Kgome_Dqu2yqErfzC5rXRdUxNhBesCVu",
+   "pptx": "1sFKqX-QdKmeecAAiaQlccG010R800A3C",
+   "script": "1FwL3Iwu0Phr1Szn7ow4WmntGBFhnJhGv",
+   "labZip": "1DuT1RbJzFvmxxGW7BL122w5GiJUcku-_"
+  },
+  "code": true
+ },
+ {
+  "lec": 48,
+  "section": 4,
+  "sectionTitle": "LangChain, LangGraph & LangSmith",
+  "title": "LangChain: tools & agents",
+  "key": "S04_L48_langchain-tools-and-agents",
+  "duration": "4:32",
+  "description": "Turn Python functions into tools with a name, description and typed arguments, build a tool registry, and write the agent loop, then see LangChain's create_agent.",
+  "drive": {
+   "video": "16xSudVLG-rHx-gdCGJDRNWWPQcnQbWr0",
+   "pptx": "1F47mfVJF6JHQ3YEbS9w8uTOkstwRvzpE",
+   "script": "1f2g-ofY4wTdVq55y3qtCLeGKq5eY3LKg",
+   "labZip": "1tdxRvpoZJN-b4SeuVTwWwJWNidKIK3Cv"
+  },
+  "code": true
+ },
+ {
+  "lec": 49,
+  "section": 4,
+  "sectionTitle": "LangChain, LangGraph & LangSmith",
+  "title": "LangGraph: state, nodes & conditional edges",
+  "key": "S04_L49_langgraph-state-nodes-and-conditional-edges",
+  "duration": "4:32",
+  "description": "Build a mini LangGraph in plain Python: a shared state dict, nodes that return partial updates, edges, and a conditional edge that loops write and review until done.",
+  "drive": {
+   "video": "16e1HZEk6a0Dm37Yng75zg0V-69CRuUPT",
+   "pptx": "1KFfT4Kw6ipvKsxS5e6sL5c-FoqE-v4GI",
+   "script": "1xxXa2I0stlR-7vKQ3AJHI6Gowu2B8JzM",
+   "labZip": "13xaVuYbe0puZZEhxV2l8GHU3GJvy_I0y"
+  },
+  "code": true
+ },
+ {
+  "lec": 50,
+  "section": 4,
+  "sectionTitle": "LangChain, LangGraph & LangSmith",
+  "title": "LangGraph: memory with checkpointers & threads",
+  "key": "S04_L50_langgraph-memory-with-checkpointers-and-threads",
+  "duration": "4:22",
+  "description": "Give a LangGraph chat memory: a checkpointer saves the messages per thread_id, the same thread continues the chat and a new thread starts fresh.",
+  "drive": {
+   "video": "1z6QaDna0hIghxrQKGFqGiqAco9Iloqun",
+   "pptx": "1mlmpb8QPaTfn5trIQmf3y-x0S7vQK9W0",
+   "script": "1-rwj976DODdNqo4lLNxKNFauIzw1o0MO",
+   "labZip": "1eKsL1F5hw_JWigE-zTE1vM92JpgJy1wg"
+  },
+  "code": true
+ },
+ {
+  "lec": 51,
+  "section": 4,
+  "sectionTitle": "LangChain, LangGraph & LangSmith",
+  "title": "LangSmith: tracing & evaluation",
+  "key": "S04_L51_langsmith-tracing-and-evaluation",
+  "duration": "4:39",
+  "description": "Build a mini LangSmith: a traceable decorator that records a tree of runs with outputs and timings, and an evaluation with a dataset, a target function and an evaluator.",
+  "drive": {
+   "video": "1LEO0ff_x3v2ox2LH9NLP39uwuZOneAtA",
+   "pptx": "1FrLQIHrLG9b69fFZi8LSybNLrZunNEf9",
+   "script": "1NYMnQjpO0oMz2vjIRMgK9dHOwpEGIeFC",
+   "labZip": "1vvQCb9wGDHMu4-lPyjbTIrgkVytxvf25"
+  },
+  "code": true
+ },
+ {
+  "lec": 52,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude Code: the agent loop (read, edit, run)",
+  "key": "S05_L52_claude-code-the-agent-loop-read-edit-run",
+  "duration": "4:38",
+  "description": "See the agent loop behind Claude Code: a scripted Claude reads, edits and runs tests on a tiny project until the failing test passes, then the real claude CLI.",
+  "drive": {
+   "video": "1Yt5eBPrnsRlvgoMOsGPI_Rbo2_b0Fp36",
+   "pptx": "17wgJwZRQNHR7x9UWwnD6M83gKd-dzPoH",
+   "script": "10lBIWqSLzDcypt9kh6odIotnhruiVNTZ",
+   "labZip": "1ZM25HTzoOI4QyKfozJHu9k17T50wp6Fn"
+  },
+  "code": true
+ },
+ {
+  "lec": 53,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude Code memory: CLAUDE.md",
+  "key": "S05_L53_claude-code-memory-claude-md",
+  "duration": "4:45",
+  "description": "See how Claude Code memory works: personal and project CLAUDE.md files, @path imports inlined recursively with a loop guard, and the token cost of every line.",
+  "drive": {
+   "video": "1GWsDc6iMBQmUxglCJok7J_e5psTzVWEU",
+   "pptx": "12a6CyzjbI1oK085qqJGL5cgTY5p5hRuj",
+   "script": "1VTrsTnm20WhapVeB7wrvkMBvi7WWIvqm",
+   "labZip": "1V8V3uKxUIEJD_GGLr9RvAxmrvawiRPUv"
+  },
+  "code": true
+ },
+ {
+  "lec": 54,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude Code skills: SKILL.md",
+  "key": "S05_L54_claude-code-skills-skill-md",
+  "duration": "4:26",
+  "description": "See how Claude Code skills work: SKILL.md frontmatter and body, matching a request to a description, and progressive disclosure that keeps context small.",
+  "drive": {
+   "video": "1eKyIBTbDQ3gqrwT2aLSHTtxWawhS72TQ",
+   "pptx": "1f7qbafXGTneeJA8sZSqHH2Izl5FBMT7_",
+   "script": "1yzNgSGTOy9xEIwtgBRQfIX6jJASu4mey",
+   "labZip": "1wUo-X8SXHZXHGp3MKc3ZQ3ogl8ggJrv6"
+  },
+  "code": true
+ },
+ {
+  "lec": 55,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude Code hooks: guardrails and automation",
+  "key": "S05_L55_claude-code-hooks-guardrails-and-automation",
+  "duration": "5:05",
+  "description": "Write Claude Code hooks: PreToolUse and PostToolUse events, regex matchers, the JSON event on stdin and exit code 2 to block a risky command.",
+  "drive": {
+   "video": "1m605bMRZ3kpLvr1PaWFikuHFz5AU6I80",
+   "pptx": "1zwOb-vI5KjHFKMI87HLshfta0cBWaCLv",
+   "script": "1GaWSpfftAWjRBw5M6lb4yx6MFc2CZaqh",
+   "labZip": "1lOYzAcfjeQ7CLKWxHY1N2t59ZQroqZEt"
+  },
+  "code": true
+ },
+ {
+  "lec": 56,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude Code slash commands & subagents",
+  "key": "S05_L56_claude-code-slash-commands-and-subagents",
+  "duration": "5:06",
+  "description": "Create Claude Code custom slash commands with $ARGUMENTS and define subagents with their own prompt, tool list and context window.",
+  "drive": {
+   "video": "1BND3FCetXp9QqmoWKpemXi-mkMbsDsCV",
+   "pptx": "1Aa4ln5KMj7azDpRrqVgn4yJ5ho_zkw9-",
+   "script": "1u07IIEHARA8NLDzwMcaCCmDQlVAZn1O7",
+   "labZip": "1yBUQEH0nHzsOEznjkDuX5QcvkhXdlzo2"
+  },
+  "code": true
+ },
+ {
+  "lec": 57,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude Code + MCP: connecting external tools",
+  "key": "S05_L57_claude-code-and-mcp-connecting-external-tools",
+  "duration": "5:13",
+  "description": "Build a mini MCP server and client in Python with tools/list and tools/call over JSON-RPC, then register a real FastMCP server with claude mcp add.",
+  "drive": {
+   "video": "18E82ZstlZoYklND7dCgOC0Wt6-iDb3AQ",
+   "pptx": "1J77b3YZ4P2HAoW0NLWKicrJDe_Ze3d6w",
+   "script": "141y82qX_oe2FRtHUBl3LSN6bxnCNfDeh",
+   "labZip": "1_szBIXlrLm8xuFIlQH26_x1P6p6vbaAp"
+  },
+  "code": true
+ },
+ {
+  "lec": 58,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude Code permissions & settings",
+  "key": "S05_L58_claude-code-permissions-and-settings",
+  "duration": "4:55",
+  "description": "Control Claude Code with allow, ask and deny permission rules in settings.json: Tool(pattern) rules, prefix and glob matching, and why deny always wins.",
+  "drive": {
+   "video": "1CIt_2SAknRi4JALOFC-cl2qWRXZqSYzT",
+   "pptx": "1OdwLiul0pxnaI48kihfEP0ePg7sRSVIs",
+   "script": "1B07ITb7FBDXv1uzvEFvGSYOf1u4U2t5A",
+   "labZip": "1UjuMRWMW0zUHtBWvE51qP3eR-bLgBXzE"
+  },
+  "code": true
+ },
+ {
+  "lec": 59,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude Agent SDK: Claude Code as a library",
+  "key": "S05_L59_claude-agent-sdk-claude-code-as-a-library",
+  "duration": "4:56",
+  "description": "Use the Claude Agent SDK pattern: call query() with a prompt and options and handle its async stream of assistant, tool-use and result messages.",
+  "drive": {
+   "video": "1UhjGAaFU-7bnkp0EgWfijGGLXMKVl6cA",
+   "pptx": "1QY1GG1_K5P6W7dLHYVUfatAzWRWe7azS",
+   "script": "1WN6tA0NPzyvldleB5bLWXwZ7C7b9aKAj",
+   "labZip": "149GEYsMDh-VIhfVlBDBc6bpowYW0-BWz"
+  },
+  "code": true
+ },
+ {
+  "lec": 60,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude API: tool use (function calling) loop",
+  "key": "S05_L60_claude-api-tool-use-function-calling-loop",
+  "duration": "4:50",
+  "description": "Write the Claude API tool use loop: describe tools with a JSON schema, run each tool_use block, return tool_result blocks and repeat until end_turn.",
+  "drive": {
+   "video": "1AmJSyx2RH49qgQ-Fb_EPuHhpuA3iMs1k",
+   "pptx": "1Fl5TkDn8GJAQcnAg5jrl4tuSt8IdFdFB",
+   "script": "1iQFhmBHuhp5xQTx4dy6srWhuE_6753RQ",
+   "labZip": "1Bxsvz99TdCrtjgM09d9IZJEiHnkzFplB"
+  },
+  "code": true
+ },
+ {
+  "lec": 61,
+  "section": 5,
+  "sectionTitle": "Claude Code",
+  "title": "Claude Code headless mode & CI",
+  "key": "S05_L61_claude-code-headless-mode-and-ci",
+  "duration": "5:07",
+  "description": "Run Claude Code headless with claude -p, read its JSON output (answer, cost, turns) and gate a CI job or GitHub Action on errors and a cost budget.",
+  "drive": {
+   "video": "1P-Tfk1rMpVKjvxHj6_lj4SotyVGIdrkE",
+   "pptx": "1KAiq6W80aH-11g9aaoHAv6X18XVOa_5H",
+   "script": "15m_OI5isTXw45NsEsJHvyMiFIJ4yDjv2",
+   "labZip": "1rlLfjGSw3cCtO_5eg8IUqNvUa87JqKGR"
+  },
+  "code": true
+ }
+]

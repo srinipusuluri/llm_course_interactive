@@ -1,0 +1,92 @@
+"""
+ML, Deep Learning & LLMs: Zero to Practice
+Lecture 55: Claude Code hooks: guardrails and automation | Lab STARTER
+
+Complete each exercise below, then run this file and compare with the expected output.
+Run:  python S05_L55_claude-code-hooks-guardrails-and-automation_lab_starter.py
+Needs: Python 3.10+ (standard library only)
+"""
+import json
+import re
+
+
+# ======================================================================
+# Exercise 1: Block sudo
+# Finish block_sudo so it returns 2 and the message Blocked: sudo is not
+# allowed when the command contains sudo, and 0 otherwise. Then test
+# both commands.
+# Expected output:
+#   ls -la: exit 0
+#   sudo apt install vim: exit 2 Blocked: sudo is not allowed
+# ======================================================================
+print("--- Exercise 1 ---")
+def block_sudo(event):
+    cmd = event.get("tool_input", {}).get("command", "")
+    # TODO: if "sudo" is in cmd, return 2, "Blocked: sudo is not allowed"
+    return 0, ""
+
+for ex1_cmd in ("ls -la", "sudo apt install vim"):
+    ex1_code, ex1_msg = block_sudo({"tool_input": {"command": ex1_cmd}})
+    print(f"{ex1_cmd}: exit {ex1_code} {ex1_msg}".strip())
+
+
+# ======================================================================
+# Exercise 2: Which hooks match?
+# Write a matching function that returns the names of the hooks whose
+# matcher fully matches a tool name, using re.fullmatch. Try Edit, Write
+# and Bash, and notice what the matcher dot star does.
+# Expected output:
+#   Edit -> ['format', 'lint', 'log']
+#   Write -> ['format', 'log']
+#   Bash -> ['log']
+# ======================================================================
+print("--- Exercise 2 ---")
+EX2_HOOKS = [("Edit|Write", "format"), ("Edit", "lint"), (".*", "log")]
+
+def matching(tool):
+    # TODO: return [name for matcher, name in EX2_HOOKS if re.fullmatch(matcher, tool)]
+    return []
+
+for ex2_tool in ("Edit", "Write", "Bash"):
+    print(ex2_tool, "->", matching(ex2_tool))
+
+
+# ======================================================================
+# Exercise 3: Guard secrets, log the rest
+# Finish protect_env and run_tool. Run the PreToolUse hooks whose
+# matcher fully matches the tool, stop with BLOCKED if one returns 2,
+# then run the PostToolUse hooks and return DONE. A blocked call never
+# reaches the logger.
+# Expected output:
+#   Read -> DONE
+#   Read -> BLOCKED (.env holds secrets)
+#   Bash -> DONE
+#   logged: ['Read', 'Bash']
+# ======================================================================
+print("--- Exercise 3 ---")
+ex3_log = []
+
+def protect_env(event):
+    path = event["tool_input"].get("file_path", "")
+    # TODO: if path ends with ".env", return 2, ".env holds secrets"
+    return 0, ""
+
+def log_tool(event):
+    ex3_log.append(event["tool_name"])
+    return 0, ""
+
+EX3_HOOKS = {"PreToolUse": [("Read|Edit", protect_env)],
+             "PostToolUse": [(".*", log_tool)]}
+
+def run_tool(tool, tool_input):
+    # TODO: for stage in ("PreToolUse", "PostToolUse"): build the event dict
+    #   (hook_event_name, tool_name, tool_input), and for every hook whose matcher
+    #   fully matches tool, call it with json.loads(json.dumps(event)).
+    #   If it returns code 2, return f"BLOCKED ({msg})". At the end return "DONE".
+    return None
+
+for ex3_tool, ex3_input in [("Read", {"file_path": "src/app.py"}),
+                            ("Read", {"file_path": ".env"}),
+                            ("Bash", {"command": "pytest"})]:
+    print(ex3_tool, "->", run_tool(ex3_tool, ex3_input))
+print("logged:", ex3_log)

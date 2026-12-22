@@ -1,0 +1,62 @@
+"""
+ML, Deep Learning & LLMs: Zero to Practice
+Lecture 3: Train / test split | Lab STARTER
+
+Complete each exercise below, then run this file and compare with the expected output.
+Run:  python S01_L03_train-test-split_lab_starter.py
+Needs: Python 3.10+, numpy and scikit-learn
+"""
+import numpy as np
+from sklearn.model_selection import train_test_split
+
+
+# ======================================================================
+# Exercise 1: Your first split
+# You have 10 samples with 2 features each. Split them with a test size
+# of 0.3 and random state 0, then print the shape of the training
+# features and the test features.
+# Expected output:
+#   train: (7, 2) test: (3, 2)
+# ======================================================================
+print("--- Exercise 1 ---")
+ex1_X = np.arange(20).reshape(10, 2)
+ex1_y = np.array([0, 0, 0, 0, 0, 1, 1, 1, 1, 1])
+# TODO: split with test_size=0.3, random_state=0
+# TODO: print the shapes of the train and test features
+# print("train:", ex1_X_train.shape, "test:", ex1_X_test.shape)
+
+
+# ======================================================================
+# Exercise 2: Keep the class ratio
+# This dataset has 8 samples of class 0 and 4 of class 1. Split it with
+# a test size of 0.25, random state 1 and stratify set to the labels.
+# Count each class in both parts with np.bincount.
+# Expected output:
+#   train counts: [6, 3]
+#   test counts : [2, 1]
+# ======================================================================
+print("--- Exercise 2 ---")
+ex2_X = np.arange(24).reshape(12, 2)
+ex2_y = np.array([0] * 8 + [1] * 4)
+# TODO: split with test_size=0.25, random_state=1, stratify=ex2_y
+# TODO: print np.bincount of the train labels and the test labels
+# print("train counts:", np.bincount(ex2_y_train).tolist())
+# print("test counts :", np.bincount(ex2_y_test).tolist())
+
+
+# ======================================================================
+# Exercise 3: Same seed, same split
+# Split the row numbers 0 to 19 with a test size of 0.25 three times,
+# using random states 7, 7 and 8. Print the sorted test rows each time,
+# and check that the same random state gives the same split.
+# Expected output:
+#   seed 7 test rows: [1, 2, 5, 11, 17]
+#   seed 7 test rows: [1, 2, 5, 11, 17]
+#   seed 8 test rows: [6, 7, 11, 15, 18]
+# ======================================================================
+print("--- Exercise 3 ---")
+ex3_rows = np.arange(20)
+for ex3_seed in (7, 7, 8):
+    # TODO: split ex3_rows with test_size=0.25, random_state=ex3_seed
+    # TODO: print the seed and the sorted test rows as a list
+    pass
